@@ -1,0 +1,12 @@
+OPERATOR D
+
+INPUT:
+  S
+  T
+  G
+
+RULES:
+  IF S < S0            -> DENY
+  IF G == VIOLATED     -> DENY
+  IF T == INACTIVE     -> NOT_NOW
+  ELSE                 -> ALLOW
